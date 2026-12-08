@@ -1,0 +1,5 @@
+model,cv_auc_mean,cv_auc_std,valid_auc_roc,pr_auc,precision,recall,f1
+XGBoost,0.8639,0.0039,0.8691,0.3981,0.2184,0.7879,0.342
+LightGBM,0.8608,0.0037,0.8688,0.3948,0.2261,0.7646,0.349
+RandomForest,0.8629,0.0039,0.8679,0.3923,0.2236,0.7759,0.3472
+LogisticRegression,0.8532,0.0043,0.8565,0.3744,0.218,0.7493,0.3378

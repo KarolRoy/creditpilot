@@ -1,0 +1,35 @@
+{
+  "note": "US-style estimate built on Lending Club data. Not a CIBIL score.",
+  "anchor_score": 600,
+  "anchor_odds_good": 6.570919435317351,
+  "anchor_meaning": "A borrower with the average risk of past loans scores 600.",
+  "pdo": 80,
+  "score_min": 300,
+  "score_max": 900,
+  "bands": [
+    {
+      "name": "Excellent",
+      "min": 750
+    },
+    {
+      "name": "Very good",
+      "min": 700
+    },
+    {
+      "name": "Good",
+      "min": 650
+    },
+    {
+      "name": "Fair",
+      "min": 600
+    },
+    {
+      "name": "Poor",
+      "min": 550
+    },
+    {
+      "name": "Very poor",
+      "min": 300
+    }
+  ]
+}

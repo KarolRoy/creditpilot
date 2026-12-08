@@ -1,0 +1,10 @@
+{
+  "note": "Assumption: grade cut-offs are a risk appetite, not a model output. Change them to see how grades move.",
+  "grades": [
+    {"grade": "A", "max_risk_pct": 7.0},
+    {"grade": "B", "max_risk_pct": 11.0},
+    {"grade": "C", "max_risk_pct": 15.0},
+    {"grade": "D", "max_risk_pct": 20.0},
+    {"grade": "E", "max_risk_pct": null}
+  ]
+}

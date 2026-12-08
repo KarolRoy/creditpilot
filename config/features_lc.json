@@ -1,0 +1,55 @@
+{
+  "currency": "USD",
+  "fixed_term_months": 36,
+  "training_note": "Limits match the loans the model learned from (Lending Club accepted loans, 2013-2014, 36 months).",
+  "inputs": [
+    {"key": "loan_amnt", "label": "Loan amount ($)", "type": "number", "min": 1000, "max": 35000, "default": 10000, "step": 500, "required": true},
+    {"key": "annual_inc", "label": "Yearly income ($)", "type": "number", "min": 4000, "max": 250000, "default": 60000, "step": 1000, "required": true},
+    {"key": "fico", "label": "FICO score (optional, if you know it)", "type": "number", "min": 660, "max": 850, "default": 700, "step": 5, "required": false},
+    {"key": "dti", "label": "Debt-to-income (%)", "type": "number", "min": 0, "max": 40, "default": 15, "step": 1, "required": true},
+    {"key": "revol_util", "label": "Card use (%)", "type": "number", "min": 0, "max": 100, "default": 40, "step": 1, "required": true},
+    {"key": "open_acc", "label": "Open credit accounts", "type": "number", "min": 0, "max": 50, "default": 10, "step": 1, "required": true},
+    {"key": "delinq_2yrs", "label": "Late payments in last 2 years", "type": "number", "min": 0, "max": 20, "default": 0, "step": 1, "required": true},
+    {"key": "emp_years", "label": "Years employed", "type": "number", "min": 0, "max": 10, "default": 3, "step": 1, "required": true},
+    {"key": "purpose", "label": "Loan purpose", "type": "choice", "default": "debt_consolidation",
+     "options": ["debt_consolidation", "credit_card", "home_improvement", "other", "major_purchase", "small_business", "car", "medical", "moving", "vacation", "house", "wedding", "renewable_energy"], "required": true},
+    {"key": "home_ownership", "label": "Home ownership", "type": "choice", "default": "RENT",
+     "options": ["RENT", "MORTGAGE", "OWN"], "required": true}
+  ],
+  "actions": [
+    {
+      "key": "revol_util",
+      "label": "Lower credit card use",
+      "mode": "abs",
+      "step": -10,
+      "max_steps": 8,
+      "floor": 5,
+      "format": "percent",
+      "takes_time": false,
+      "note": "Pay down card balances so you use less of your limit."
+    },
+    {
+      "key": "dti",
+      "label": "Lower debt-to-income",
+      "mode": "abs",
+      "step": -3,
+      "max_steps": 6,
+      "floor": 3,
+      "format": "percent",
+      "takes_time": false,
+      "note": "Repay or close a loan early so less of your income goes to debt."
+    },
+    {
+      "key": "loan_amnt",
+      "label": "Ask for a smaller loan",
+      "mode": "pct",
+      "step": -10,
+      "max_steps": 5,
+      "floor": 1000,
+      "format": "dollars",
+      "takes_time": false,
+      "note": "A smaller loan is a smaller risk for the lender."
+    }
+  ],
+  "never_advise": ["fico", "age", "dependents"]
+}

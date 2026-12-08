@@ -1,0 +1,14 @@
+# Put this file at:  .streamlit/config.toml   (next to secrets.toml)
+# st.dataframe / st.data_editor are drawn on a canvas, so they read their colours
+# and font from here, not from theme.css.
+
+[theme]
+base = "light"
+primaryColor = "#1B8A4E"
+backgroundColor = "#EDEEEE"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#2A302D"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

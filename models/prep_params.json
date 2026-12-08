@@ -1,0 +1,37 @@
+{
+  "medians": {
+    "monthly_income": 5400.0,
+    "dependents": 0.0,
+    "late_30_59": 0.0,
+    "late_60_89": 0.0,
+    "late_90": 0.0
+  },
+  "caps": {
+    "utilisation": 2.0,
+    "debt_ratio": 5.0,
+    "monthly_income": 100000,
+    "late_30_59": 10,
+    "late_60_89": 10,
+    "late_90": 10,
+    "open_lines": 40,
+    "real_estate_loans": 10,
+    "dependents": 10
+  },
+  "features": [
+    "utilisation",
+    "age",
+    "late_30_59",
+    "debt_ratio",
+    "monthly_income",
+    "open_lines",
+    "late_90",
+    "real_estate_loans",
+    "late_60_89",
+    "dependents",
+    "income_missing",
+    "total_late",
+    "income_per_person"
+  ],
+  "target": "default",
+  "seed": 42
+}

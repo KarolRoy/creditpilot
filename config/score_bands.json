@@ -1,0 +1,36 @@
+{
+  "base_score": 650,
+  "base_odds": 30,
+  "pdo": 50,
+  "min_score": 300,
+  "max_score": 900,
+  "prob_floor": 0.001,
+  "prob_ceiling": 0.999,
+  "bands": [
+    {
+      "min": 750,
+      "name": "Excellent",
+      "risk": "Very low risk"
+    },
+    {
+      "min": 700,
+      "name": "Good",
+      "risk": "Low risk"
+    },
+    {
+      "min": 650,
+      "name": "Fair",
+      "risk": "Medium risk"
+    },
+    {
+      "min": 550,
+      "name": "Poor",
+      "risk": "High risk"
+    },
+    {
+      "min": 300,
+      "name": "Very Poor",
+      "risk": "Very high risk"
+    }
+  ]
+}

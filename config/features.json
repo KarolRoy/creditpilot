@@ -1,0 +1,69 @@
+{
+  "actions": [
+    {
+      "key": "utilisation_pct",
+      "label": "Lower credit card use",
+      "mode": "abs",
+      "step": -10,
+      "max_steps": 8,
+      "floor": 5,
+      "format": "percent",
+      "takes_time": false,
+      "note": "Pay down card balances so you use less of your limit."
+    },
+    {
+      "key": "monthly_debt_inr",
+      "label": "Reduce monthly loan payments (EMIs)",
+      "mode": "pct",
+      "step": -10,
+      "max_steps": 5,
+      "floor": 0,
+      "format": "rupees",
+      "takes_time": false,
+      "note": "Repay or close a loan early to cut your monthly burden."
+    },
+    {
+      "key": "monthly_income_inr",
+      "label": "Increase monthly income",
+      "mode": "pct",
+      "step": 10,
+      "max_steps": 3,
+      "format": "rupees",
+      "takes_time": true,
+      "note": "A raise or extra income. Usually slow to change."
+    },
+    {
+      "key": "late_90",
+      "label": "Fewer 90+ day late payments",
+      "mode": "abs",
+      "step": -1,
+      "max_steps": 5,
+      "floor": 0,
+      "format": "count",
+      "takes_time": true,
+      "note": "Pay every bill on time. Old late marks drop off after 2 years."
+    },
+    {
+      "key": "late_60_89",
+      "label": "Fewer 60-89 day late payments",
+      "mode": "abs",
+      "step": -1,
+      "max_steps": 5,
+      "floor": 0,
+      "format": "count",
+      "takes_time": true,
+      "note": "Pay every bill on time. Old late marks drop off after 2 years."
+    },
+    {
+      "key": "late_30_59",
+      "label": "Fewer 30-59 day late payments",
+      "mode": "abs",
+      "step": -1,
+      "max_steps": 5,
+      "floor": 0,
+      "format": "count",
+      "takes_time": true,
+      "note": "Pay every bill on time. Old late marks drop off after 2 years."
+    }
+  ]
+}

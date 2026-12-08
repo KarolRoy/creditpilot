@@ -1,0 +1,114 @@
+{
+  "comparison": [
+    {
+      "model": "LogisticRegression",
+      "valid_auc": 0.6476,
+      "test_auc": 0.6512,
+      "test_pr_auc": 0.2098,
+      "test_brier": 0.1108
+    },
+    {
+      "model": "DecisionTree",
+      "valid_auc": 0.6195,
+      "test_auc": 0.6275,
+      "test_pr_auc": 0.1871,
+      "test_brier": 0.112
+    },
+    {
+      "model": "XGBoost",
+      "valid_auc": 0.6631,
+      "test_auc": 0.6645,
+      "test_pr_auc": 0.2196,
+      "test_brier": 0.1101
+    }
+  ],
+  "calibrator": "sigmoid (Platt)",
+  "monotone": {
+    "loan_amnt": 1,
+    "annual_inc": -1,
+    "dti": 1,
+    "revol_util": 1,
+    "fico": -1,
+    "delinq_2yrs": 1,
+    "inq_last_6mths": 1,
+    "pub_rec": 1
+  },
+  "xgb_test_before": {
+    "auc": 0.6645,
+    "pr_auc": 0.2196,
+    "brier": 0.1101
+  },
+  "xgb_test_after": {
+    "auc": 0.6645,
+    "pr_auc": 0.2196,
+    "brier": 0.1101
+  },
+  "accuracy_table": [
+    {
+      "model": "LogisticRegression",
+      "cut_off": "approve limit 0.15",
+      "test_auc": 0.6512,
+      "top10pct_catches": 0.188,
+      "accuracy": 0.66,
+      "balanced_acc": 0.605,
+      "precision": 0.201,
+      "recall": 0.529,
+      "f1": 0.291
+    },
+    {
+      "model": "LogisticRegression",
+      "cut_off": "best-F1 cut-off 0.148",
+      "test_auc": 0.6512,
+      "top10pct_catches": 0.188,
+      "accuracy": 0.651,
+      "balanced_acc": 0.606,
+      "precision": 0.199,
+      "recall": 0.545,
+      "f1": 0.292
+    },
+    {
+      "model": "DecisionTree",
+      "cut_off": "approve limit 0.15",
+      "test_auc": 0.6275,
+      "top10pct_catches": 0.212,
+      "accuracy": 0.654,
+      "balanced_acc": 0.585,
+      "precision": 0.189,
+      "recall": 0.492,
+      "f1": 0.273
+    },
+    {
+      "model": "DecisionTree",
+      "cut_off": "best-F1 cut-off 0.139",
+      "test_auc": 0.6275,
+      "top10pct_catches": 0.212,
+      "accuracy": 0.624,
+      "balanced_acc": 0.586,
+      "precision": 0.183,
+      "recall": 0.534,
+      "f1": 0.273
+    },
+    {
+      "model": "XGBoost",
+      "cut_off": "approve limit 0.15",
+      "test_auc": 0.6645,
+      "top10pct_catches": 0.201,
+      "accuracy": 0.67,
+      "balanced_acc": 0.612,
+      "precision": 0.208,
+      "recall": 0.534,
+      "f1": 0.299
+    },
+    {
+      "model": "XGBoost",
+      "cut_off": "best-F1 cut-off 0.152",
+      "test_auc": 0.6645,
+      "top10pct_catches": 0.201,
+      "accuracy": 0.678,
+      "balanced_acc": 0.611,
+      "precision": 0.21,
+      "recall": 0.52,
+      "f1": 0.299
+    }
+  ]
+}

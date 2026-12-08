@@ -1,0 +1,5 @@
+{
+  "note": "Assumption: a risk appetite, not a model output. Change to see how decisions move.",
+  "approve_if_risk_at_most_pct": 15.0,
+  "decline_if_risk_above_pct": 25.0
+}

@@ -1,0 +1,4 @@
+model,valid_auc,test_auc,test_pr_auc,test_brier
+LogisticRegression,0.6476,0.6512,0.2098,0.1108
+DecisionTree,0.6195,0.6275,0.1871,0.112
+XGBoost,0.6631,0.6645,0.2196,0.1101

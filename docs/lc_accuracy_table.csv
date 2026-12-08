@@ -1,0 +1,7 @@
+model,cut_off,test_auc,top10pct_catches,accuracy,balanced_acc,precision,recall,f1
+LogisticRegression,approve limit 0.15,0.6512,0.188,0.66,0.605,0.201,0.529,0.291
+LogisticRegression,best-F1 cut-off 0.148,0.6512,0.188,0.651,0.606,0.199,0.545,0.292
+DecisionTree,approve limit 0.15,0.6275,0.212,0.654,0.585,0.189,0.492,0.273
+DecisionTree,best-F1 cut-off 0.139,0.6275,0.212,0.624,0.586,0.183,0.534,0.273
+XGBoost,approve limit 0.15,0.6645,0.201,0.67,0.612,0.208,0.534,0.299
+XGBoost,best-F1 cut-off 0.152,0.6645,0.201,0.678,0.611,0.21,0.52,0.299
